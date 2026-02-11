@@ -1,0 +1,16 @@
+<table class="table">
+  <tr>
+    <th>ID</th>
+    <th>Car</th>
+    <th>Status</th>
+    <th>Action</th>
+  </tr>
+
+  <tr th:each="b : ${list}">
+    <td th:text="${b.id}"></td>
+    <td th:text="${b.car.model}"></td>
+    <td th:text="${b.status}"></td>
+    <td><a th:href="@{/cancel/{id}(id=${b.id})}" class="btn btn-danger">Cancel</a></td>
+  </tr>
+</table>
+>
